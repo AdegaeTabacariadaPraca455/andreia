@@ -221,6 +221,14 @@ window.cardapioData = [
             "price": "95,00"
           }
         ]
+      },
+      {
+        "title": "Mini pizza",
+        "description": "( calabresa , marguerita , frango , presunto e mussarela )",
+        "pricePrefix": "A partir de",
+        "price": "200,00",
+        "image": "logo.jpg",
+        "variations": []
       }
     ]
   },
@@ -338,7 +346,7 @@ window.cardapioData = [
         "title": "Roscas e Brioches",
         "description": "Uma seleção de roscas e brioches, doces e salgados, para quem gosta de um toque especial na refeição. Diferentes sabores, formatos e recheios para escolher o seu favorito.",
         "pricePrefix": "A partir de",
-        "price": "18,00",
+        "price": "22,00",
         "image": "IMG/Rosca Doce.jpg",
         "variations": [
           {
@@ -937,7 +945,7 @@ window.cardapioData = [
         "title": "Baguetes (16 pedços)",
         "description": "Tradicional, Italiana, Calabresa ou Light.",
         "pricePrefix": "A partir de",
-        "price": "65,00",
+        "price": "75,00",
         "image": "IMG/baguete.jpg",
         "variations": []
       },
